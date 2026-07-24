@@ -65,11 +65,11 @@ README.md
 
 ### Executive Overview
 
-![Executive Overview](Executive Overview.png)
+![Executive Overview](Executive%20Overview.jpg)
 
 ### Flight Operations Analysis
 
-![Flight Operations Analysis](Flight Operations Analysis.png)
+![Flight Operations Analysis](Flight%20Operations%20Analysis.jpg)
 
 ---
 
