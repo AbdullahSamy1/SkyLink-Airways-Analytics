@@ -69,7 +69,7 @@ README.md
 
 ### Flight Operations Analysis
 
-![Flight Operations Analysis](Flight%20Operations%20Analysis.jpg)
+![Flight Operations Analysis](Flights%20Operations%20Analysis.jpg)
 
 ---
 
