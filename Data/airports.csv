@@ -1,0 +1,11 @@
+Airport_ID,Code,Airport_Name,City,Country
+1,DXB,Dubai International,Dubai,UAE
+2,AUH,Abu Dhabi International,Abu Dhabi,UAE
+3,SHJ,Sharjah International,Sharjah,UAE
+4,CAI,Cairo International,Cairo,Egypt
+5,JED,King Abdulaziz International,Jeddah,Saudi Arabia
+6,RUH,King Khalid International,Riyadh,Saudi Arabia
+7,DOH,Hamad International,Doha,Qatar
+8,LHR,Heathrow,London,UK
+9,CDG,Charles de Gaulle,Paris,France
+10,JFK,John F. Kennedy International,New York,USA

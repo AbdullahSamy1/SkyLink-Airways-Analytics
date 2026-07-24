@@ -1,0 +1,61 @@
+Aircraft_ID,Registration_Number,Manufacturer,Model,Capacity,Status
+1,A6-1001,Embraer,E195,100,Maintenance
+2,A6-1002,Embraer,E195,100,Maintenance
+3,A6-1003,Embraer,E195,180,Active
+4,A6-1004,Boing,737 MAX 8,150,Active
+5,A6-1005,Boing,737 MAX 8,150,Active
+6,A6-1006,Airbus,A321,220,Maintenance
+7,A6-1007,Embraer,E195,300,Active
+8,A6-1008,Embraer,E195,100,Active
+9,A6-1009,Airbus,A320,220,Active
+10,A6-1010,Airbus,A330,180,Maintenance
+11,A6-1011,Boing,737-800,300,Maintenance
+12,A6-1012,Airbus,A320,150,Maintenance
+13,A6-1013,Embraer,E190,220,Active
+14,A6-1014,Embraer,E195,150,Active
+15,A6-1015,Boing,787-9,220,Maintenance
+16,A6-1016,Boing,787-9,220,Active
+17,A6-1017,Embraer,E190,220,Maintenance
+18,A6-1018,Embraer,E190,150,Maintenance
+19,A6-1019,Boing,737 MAX 8,180,Maintenance
+20,A6-1020,Airbus,A320,100,Active
+21,A6-1021,Airbus,A320,150,Maintenance
+22,A6-1022,Embraer,E190,300,Active
+23,A6-1023,Airbus,A321,300,Maintenance
+24,A6-1024,Embraer,E190,220,Active
+25,A6-1025,Boing,737 MAX 8,300,Maintenance
+26,A6-1026,Airbus,A320,180,Maintenance
+27,A6-1027,Boing,737-800,100,Maintenance
+28,A6-1028,Airbus,A321,180,Active
+29,A6-1029,Boing,737-800,100,Maintenance
+30,A6-1030,Airbus,A320,180,Maintenance
+31,A6-1031,Embraer,E190,100,Active
+32,A6-1032,Embraer,E195,150,Maintenance
+33,A6-1033,Airbus,A330,100,Active
+34,A6-1034,Boing,737-800,220,Active
+35,A6-1035,Embraer,E190,300,Active
+36,A6-1036,Embraer,E190,150,Active
+37,A6-1037,Airbus,A320,100,Maintenance
+38,A6-1038,Embraer,E195,100,Maintenance
+39,A6-1039,Airbus,A320,220,Maintenance
+40,A6-1040,Embraer,E195,180,Maintenance
+41,A6-1041,Embraer,E190,300,Maintenance
+42,A6-1042,Airbus,A320,150,Active
+43,A6-1043,Airbus,A320,150,Active
+44,A6-1044,Embraer,E195,300,Active
+45,A6-1045,Airbus,A321,150,Maintenance
+46,A6-1046,Embraer,E190,100,Maintenance
+47,A6-1047,Airbus,A330,150,Active
+48,A6-1048,Boing,737-800,220,Maintenance
+49,A6-1049,Airbus,A330,220,Active
+50,A6-1050,Embraer,E195,150,Active
+51,A6-1051,Embraer,E190,180,Active
+52,A6-1052,Embraer,E195,180,Active
+53,A6-1053,Boing,787-9,300,Active
+54,A6-1054,Boing,737 MAX 8,300,Maintenance
+55,A6-1055,Airbus,A321,180,Maintenance
+56,A6-1056,Airbus,A330,180,Maintenance
+57,A6-1057,Airbus,A321,100,Active
+58,A6-1058,Boing,737 MAX 8,100,Maintenance
+59,A6-1059,Boing,787-9,100,Active
+60,A6-1060,Embraer,E195,220,Active

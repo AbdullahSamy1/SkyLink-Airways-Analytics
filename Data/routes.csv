@@ -1,0 +1,11 @@
+Route_ID,Origin_Airport,Destination_Airport,Distance_KM,Estimated_Flight_Time,Status
+1,DXB,CAI,2420,210,Suspended
+2,DXB,RUH,870,120,Suspended
+3,DXB,DOH,390,70,Active
+4,CAI,JED,1210,120,Active
+5,CAI,RUH,1630,150,Suspended
+6,RUH,JED,850,90,Active
+7,DOH,LHR,5240,420,Suspended
+8,LHR,CDG,340,75,Active
+9,CDG,JFK,5840,480,Active
+10,JFK,DXB,11000,720,Active
